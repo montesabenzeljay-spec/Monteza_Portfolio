@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My IT Portfolio</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: rgb(30, 175, 253);
+        color: rgb(0, 0, 0);
+    }
+
+   header {
+   
+    position: relative;
+
+    height: 400px; 
+    color: white;
+    text-align: center; 
+    padding: 20px;
+    overflow: hidden;
+    
+}
+
+header img.profile-pic {
+    display: block;      
+    margin: 0 auto;      
+}
+
+.name-block {
+    display: block;     
+    margin-top: 10px;    
+}
+
+
+#bg-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 250%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+
+    section {
+        padding: 20px;
+        max-width: 900px;
+        margin: auto;
+    }
+
+    h2 {
+        color: #ffffff;
+        border-bottom: 2px solid #000000;
+        padding-bottom: 5px;
+    }
+
+    .project {
+        text-align: center;
+        padding: 20px;
+    }
+
+    footer {
+        background-color: #333;
+        color: white;
+        text-align: center;
+        padding: 10px;
+        margin-top: 20px;
+    }
+
+    .name-block {
+        display: inline-block;
+        margin-top: 10px;
+    }
+
+    .name {
+        border: 3px solid rgb(95, 124, 202);   
+        display: block;     
+        padding: 10px 20px;         
+        border-radius: 10px;        
+        background-color: rgba(28, 75, 102, 0.5);
+        margin: 0;
+    }
+
+    .course {
+        border: 3px solid rgb(95, 123, 202);     
+        display: block;
+        padding: 5px 15px;         
+        border-radius: 10px;        
+        background-color: rgba(12, 45, 65, 0.5);
+        margin-top: 8px;
+    }
+
+    p {
+        font-size: 20px; 
+    }
+
+   
+    .slideshow-container {
+        position: relative;
+        max-width: 600px;
+        margin: auto;
+    }
+
+    .slide {
+        display: none;
+    }
+
+    .slide img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .prev, .next {
+        cursor: pointer;
+        position: absolute;
+        top: 50%;
+        padding: 12px;
+        margin-top: -22px;
+        color: white;
+        font-weight: bold;
+        font-size: 25px;
+        border-radius: 3px;
+        background-color: rgba(104, 155, 196, 0.5);
+        user-select: none;
+    }
+
+    .prev {
+        left: 0;
+    }
+
+    .next {
+        right: 0;
+    }
+
+    .prev:hover, .next:hover {
+        background-color: rgba(0, 0, 0, 0.8);
+    }
+    .game {
+    font-weight: bold;
+    border: 2px solid rgb(87, 194, 255);
+    display: inline-block; 
+    padding: 5px 10px;
+    border-radius: 0px;
+    background-color: rgba(0,0,0,0.05);
+    margin: 10px 0;
+}
+
+.game-wrapper {
+    text-align: center;
+}
+
+    .logodesign{
+        font-weight: bold;
+    border: 2px solid rgb(87, 194, 255);
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 5px;
+    background-color: rgba(0,0,0,0.05);
+    }
+    .logo-slideshow {
+    max-width: 400px;
+    margin: 20px auto;
+    position: relative;
+}
+
+.logo-slide {
+    display: none;
+}
+
+.logo-slide img {
+    width: 100%;
+    border-radius: 10px;
+}
+.jersey-slideshow {
+    max-width: 400px;
+    margin: 20px auto;
+    position: relative;
+}
+
+.jersey-slide {
+    display: none;
+}
+
+.jersey-slide img {
+    width: 100%;
+    border-radius: 10px;
+}
+.profile-pic {
+    width: 200px;         
+    height: 200px;        
+    border-radius: 50%;   
+    object-fit: cover;   
+}
+.skills{
+    color: black;
+}
+
+
+
+</style>
+</head>
+<body>
+
+<header>
+    <video autoplay muted loop playsinline id="bg-video">
+        <source src="video/benzelbackground.mp4" type="video/mp4">
+    </video>
+    
+    <img src="image/benzel.jpg" class="profile-pic">
+
+    <div class="name-block">
+        <h1 class="name">Benzel Jay Monteza</h1>
+        <p class="course">Information Technology Student</p>
+    </div>
+</header>
+
+
+<section>
+    <h1>About Me</h1>
+    <p>I am an IT student with a strong drive for project management and business innovation.
+I excel in leading projects from concept to completion, ensuring that ideas are transformed into impactful solutions.
+I thrive on learning new strategies and technologies to create projects that are both functional and market-driven.
+My passion lies in developing innovative concepts, managing cross-functional teams, and crafting solutions 
+that not only meet technical goals but also deliver measurable business value.I also enjoy designing creative brand identities 
+and digital products that enhance market presence and engage audiences effectively.</p>
+</section>
+
+<section>
+    <h2 class = "skills">Skills</h2>
+    <ul>
+        <li>Project Managment</li>
+        <li>leadership</li>
+        <li>Effective Communication</li>
+        <li>Networking & Troubleshooting</li>
+    </ul>
+</section>
+
+<section>
+    <h2 class = "skills">Projects</h2>
+    <div class="game-wrapper">
+        <p class="game">LOGO AND INTERFACE</p>
+    </div>
+    <div class="project">
+        <div class="slideshow-container">
+            <div class="slide">
+                <img src="image/interface2.jpg" alt="Project 1">
+            </div>
+            <div class="slide">
+                <img src="image/interface.jpg" alt="Project 2">
+            </div>
+        
+            <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+            <a class="next" onclick="plusSlides(1)">&#10095;</a>
+        </div>
+        <p class="logodesign">LAYOUT DESIGN</p>
+        <div class="slideshow-container logo-slideshow">
+    <div class="logo-slide">
+        <img src="image/layout3.jpg" alt="Logo 1">
+    </div>
+    <div class="logo-slide">
+        <img src="image/layout2.jpg" alt="Logo 2">
+    </div>
+    <div class="logo-slide">
+        <img src="image/layout1.jpg" alt="Logo 3">
+    </div>
+    
+
+    <a class="prev" onclick="plusLogoSlides(-1)">&#10094;</a>
+    <a class="next" onclick="plusLogoSlides(1)">&#10095;</a>
+</div>
+ 
+    
+    
+
+
+
+
+    </div>
+</section>
+
+<section>
+   
+</section>
+
+<section>
+    <h2 class = "skills">Education</h2>
+    <p>Bachelor of Science in Information Technology<br>
+       STI WNU(2022 - Present)</p>
+</section>
+
+<section>
+    <h2 class = "skills">Contact</h2>
+    <p>Email: montesabenzeljay@gmail.com</p>
+    <p>Phone: 09506974025</p>
+    <p> Facebook: Zyblen Jayx Zamonte</p>
+</section>
+
+<footer>
+    <p>© 2025 Benzel Jay Monteza. All rights reserved.</p>
+</footer>
+
+<script>
+let slideIndex = 1;
+showSlides(slideIndex);
+
+function plusSlides(n) {
+    showSlides(slideIndex += n);
+}
+
+function showSlides(n) {
+    let i;
+    let slides = document.getElementsByClassName("slide");
+    if (n > slides.length) {slideIndex = 1}    
+    if (n < 1) {slideIndex = slides.length}
+    for (i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";  
+    }
+    slides[slideIndex-1].style.display = "block";  
+}
+let logoSlideIndex = 1;
+showLogoSlides(logoSlideIndex);
+
+function plusLogoSlides(n) {
+    showLogoSlides(logoSlideIndex += n);
+}
+
+function showLogoSlides(n) {
+    let i;
+    let slides = document.getElementsByClassName("logo-slide");
+    if (n > slides.length) { logoSlideIndex = 1 }
+    if (n < 1) { logoSlideIndex = slides.length }
+    for (i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+    }
+    slides[logoSlideIndex - 1].style.display = "block";
+}
+
+
+
+
+
+</script>
+
+</body>
+</html>
